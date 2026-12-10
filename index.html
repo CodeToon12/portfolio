@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jesús David Flores Morales — Desarrollador Fullstack</title>
+  <meta name="description" content="Desarrollador fullstack en CDMX. Sistemas web, APIs REST con Java y Python, optimización de bases de datos y CI/CD.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="arriba">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#arriba">
+      <span class="brand-mark">JF</span>
+      <span class="brand-name">Jesús Flores</span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#stack">Stack</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-small btn-solid" href="mailto:jesus502david@outlook.com">Hablemos</a>
+    <button class="nav-burger" id="navBurger" aria-label="Abrir menú">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker"><span class="dot"></span> Disponible para proyectos freelance y tiempo completo</p>
+        <h1>Convierto ideas en software <em>que se sostiene</em>.</h1>
+        <p class="lede">Soy Jesús David, ingeniero en TI y desarrollador fullstack en CDMX. Construyo portales, sistemas internos y APIs —de Java o Python— que siguen funcionando cuando los datos crecen y el equipo cambia.</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-ghost" href="mailto:jesus502david@outlook.com">Escríbeme</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>2+</strong> años entregando en producción</li>
+          <li><strong>3</strong> stacks de backend en producción</li>
+          <li><strong>CDMX</strong> · trabajo remoto</li>
+        </ul>
+      </div>
+      <aside class="terminal" aria-hidden="true">
+        <div class="terminal-bar"><span></span><span></span><span></span>
+          <em>perfil.json</em>
+        </div>
+<pre>{
+  <span class="k">"nombre"</span>: <span class="s">"Jesús David Flores Morales"</span>,
+  <span class="k">"rol"</span>: <span class="s">"Fullstack Developer"</span>,
+  <span class="k">"backend"</span>: [<span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>,
+             <span class="s">"Python"</span>, <span class="s">"Flask"</span>, <span class="s">"C#"</span>],
+  <span class="k">"datos"</span>: [<span class="s">"PostgreSQL"</span>, <span class="s">"SQL Server"</span>],
+  <span class="k">"ci_cd"</span>: [<span class="s">"GitLab CI"</span>, <span class="s">"GitHub Actions"</span>],
+  <span class="k">"café"</span>: <span class="n">true</span>
+}</pre>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="wrap">
+      <h2 class="sec-title"><span>01</span> Lo que puedo hacer por tu proyecto</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Sistemas web a la medida</h3>
+          <p>Portales de clientes, paneles internos, gestión de tickets y facturación. Interfaces claras que la gente usa sin manual.</p>
+        </article>
+        <article class="card">
+          <h3>APIs REST sólidas</h3>
+          <p>Backend en Spring Boot, Flask o .NET con pruebas, dockerización y documentación para que cualquier front conecte sin fricción.</p>
+        </article>
+        <article class="card">
+          <h3>Bases de datos que aguantan</h3>
+          <p>Rediseño de consultas, índices y modelos en PostgreSQL, SQL Server y MySQL. Menos tiempo de espera, más usuarios por segundo.</p>
+        </article>
+        <article class="card">
+          <h3>Automatización y CI/CD</h3>
+          <p>Pipelines con GitHub Actions o GitLab CI, Gitflow y despliegues reproducibles. Menos errores humanos, más entregas tranquilas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section alt" id="proyectos">
+    <div class="wrap">
+      <h2 class="sec-title"><span>02</span> Proyectos</h2>
+      <div class="projects">
+        <article class="proj">
+          <div class="proj-head">
+            <h3>Portal de clientes (CRM)</h3>
+            <a href="https://github.com/CodeToon12/Ejemplo-CRM" target="_blank" rel="noopener">Código →</a>
+          </div>
+          <p>Portal con accesos para clientes, módulos de tickets, recibos y servicios. Frontend en JavaScript puro y servidor de pruebas en Python.</p>
+          <p class="tags">JavaScript · HTML5 · CSS3 · Python</p>
+        </article>
+        <article class="proj">
+          <div class="proj-head">
+            <h3>nomina-api</h3>
+            <a href="https://github.com/CodeToon12/nomina-api" target="_blank" rel="noopener">Código →</a>
+          </div>
+          <p>API REST de nóminas: cálculo de quincenas con deducciones, ISR por tramos y horas extra. Probada con unit tests y lista para Docker.</p>
+          <p class="tags">Java · Spring Boot · PostgreSQL · Docker</p>
+        </article>
+        <article class="proj">
+          <div class="proj-head">
+            <h3>verificador-identidad</h3>
+            <a href="https://github.com/CodeToon12/verificador-identidad" target="_blank" rel="noopener">Código →</a>
+          </div>
+          <p>Microservicio que lee identificaciones oficiales con OCR y coteja los datos contra registros. Inspirado en un sistema real de verificación.</p>
+          <p class="tags">Python · Flask · OCR · Docker</p>
+        </article>
+        <article class="proj">
+          <div class="proj-head">
+            <h3>WebXR — Realidad aumentada</h3>
+            <a href="https://github.com/CodeToon12/WebXR" target="_blank" rel="noopener">Código →</a>
+          </div>
+          <p>Prototipo de experiencia en realidad aumentada publicado como build WebGL de Unity. Experimento que se volvió demo navegable.</p>
+          <p class="tags">Unity · WebGL · Realidad aumentada</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="section" id="stack">
+    <div class="wrap">
+      <h2 class="sec-title"><span>03</span> Stack y herramientas</h2>
+      <div class="stack-grid">
+        <div class="stack-col">
+          <h4>Backend</h4>
+          <p class="chips"><span>Java</span><span>Spring Boot</span><span>Python</span><span>Flask</span><span>C#</span><span>Laravel</span><span>PHP</span></p>
+        </div>
+        <div class="stack-col">
+          <h4>Frontend</h4>
+          <p class="chips"><span>JavaScript ES6+</span><span>HTML5</span><span>CSS3</span><span>Consumo de APIs REST</span></p>
+        </div>
+        <div class="stack-col">
+          <h4>Datos</h4>
+          <p class="chips"><span>PostgreSQL</span><span>SQL Server</span><span>MySQL</span></p>
+        </div>
+        <div class="stack-col">
+          <h4>Infra y prácticas</h4>
+          <p class="chips"><span>Ubuntu Linux</span><span>Docker</span><span>Git</span><span>GitLab CI/CD</span><span>GitHub Actions</span><span>Scrum / Agile</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="wrap contact-box">
+      <h2>¿Tienes un proyecto en mente?</h2>
+      <p>Cuéntame qué necesitas y te respondo el mismo día. Sin compromiso, con una propuesta clara.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="mailto:jesus502david@outlook.com">jesus502david@outlook.com</a>
+        <a class="btn btn-ghost" href="https://github.com/CodeToon12" target="_blank" rel="noopener">Ver mi GitHub</a>
+      </div>
+      <p class="note">Iztapalapa, CDMX · Disponibilidad para remoto y híbrido</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© <span id="year"></span> Jesús David Flores Morales</p>
+    <p>Hecho a mano en CDMX, sin plantillas.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
