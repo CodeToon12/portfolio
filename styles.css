@@ -170,3 +170,46 @@ footer { border-top: 1px solid var(--line); background: #fff; }
   .nav-burger { display: block; margin-left: auto; }
   .nav .btn-small { display: none; }
 }
+/* ---------- tema oscuro ---------- */
+html[data-theme="dark"] {
+  --ink: #e8eef7;
+  --ink-soft: #9db0c6;
+  --paper: #0b1220;
+  --card: #111c30;
+  --line: #24344d;
+  --blue: #6ea8ff;
+  --blue-dark: #8fbcff;
+}
+html[data-theme="dark"] .nav { background: rgba(11, 18, 32, .88); }
+html[data-theme="dark"] .section.alt { background: #0e1626; }
+html[data-theme="dark"] footer { background: var(--card); }
+html[data-theme="dark"] .kicker { background: var(--card); }
+html[data-theme="dark"] .chips span { background: var(--card); }
+html[data-theme="dark"] .brand-mark { background: var(--blue); }
+html[data-theme="dark"] .btn-ghost:hover { background: var(--ink); color: #0b1220; }
+html[data-theme="dark"] .contact-box { background: #16233a; border: 1px solid var(--line); }
+html[data-theme="dark"] .links { background: var(--card); }
+
+/* ---------- theme toggle ---------- */
+.theme-toggle {
+  display: grid; place-items: center;
+  width: 38px; height: 38px; border-radius: 10px;
+  border: 1px solid var(--line); background: transparent;
+  color: var(--ink); cursor: pointer; transition: .18s ease;
+}
+.theme-toggle:hover { border-color: var(--ink-soft); }
+.theme-toggle .sun { display: none; }
+html[data-theme="dark"] .theme-toggle .sun { display: block; }
+html[data-theme="dark"] .theme-toggle .moon { display: none; }
+
+/* ---------- proceso ---------- */
+.process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+.step-num { font-family: var(--mono); font-size: 13px; color: var(--blue); }
+.step h3 { font-size: 16px; margin: 10px 0 8px; }
+.step p { color: var(--ink-soft); font-size: 14px; }
+.guarantee { margin-top: 30px; text-align: center; font-family: var(--mono); font-size: 13px; color: var(--ink-soft); }
+.guarantee strong { color: var(--ink); }
+
+@media (max-width: 980px) { .process { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .process { grid-template-columns: 1fr; } }

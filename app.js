@@ -32,3 +32,14 @@ document.querySelectorAll(".card, .proj, .stack-col, .contact-box").forEach((el)
 
 // año automático en el pie
 document.getElementById("year").textContent = new Date().getFullYear();
+// tema claro/oscuro: respeta la preferencia del sistema y guarda la elección
+const root = document.documentElement;
+const guardado = localStorage.getItem("tema");
+const inicial = guardado || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+root.setAttribute("data-theme", inicial);
+
+document.getElementById("themeToggle").addEventListener("click", () => {
+  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  localStorage.setItem("tema", next);
+});
