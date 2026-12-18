@@ -214,3 +214,92 @@ html[data-theme="dark"] .theme-toggle .moon { display: none; }
 
 @media (max-width: 980px) { .process { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .process { grid-template-columns: 1fr; } }
+
+/* ---------- liquid glass (inspirado en iOS) ---------- */
+/* Capa de color suave detrás de todo el sitio */
+body {
+  background:
+    radial-gradient(900px 620px at 12% -6%, rgba(36, 97, 242, .17), transparent 62%),
+    radial-gradient(820px 620px at 92% 10%, rgba(124, 58, 237, .14), transparent 62%),
+    radial-gradient(950px 720px at 50% 112%, rgba(14, 165, 233, .13), transparent 62%),
+    var(--paper);
+  background-attachment: fixed;
+}
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(900px 620px at 12% -6%, rgba(36, 97, 242, .24), transparent 62%),
+    radial-gradient(820px 620px at 92% 10%, rgba(139, 92, 246, .18), transparent 62%),
+    radial-gradient(950px 720px at 50% 112%, rgba(14, 165, 233, .16), transparent 62%),
+    var(--paper);
+  background-attachment: fixed;
+}
+
+/* paneles de vidrio */
+.nav {
+  background: rgba(246, 248, 251, .6);
+  backdrop-filter: blur(22px) saturate(1.6);
+  -webkit-backdrop-filter: blur(22px) saturate(1.6);
+  border-bottom: 1px solid rgba(255, 255, 255, .55);
+}
+.card, .proj, .step {
+  background: rgba(255, 255, 255, .55);
+  backdrop-filter: blur(18px) saturate(1.5);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  border: 1px solid rgba(255, 255, 255, .7);
+  border-radius: 20px;
+  box-shadow: 0 8px 28px rgba(19, 39, 58, .07), inset 0 1px 0 rgba(255, 255, 255, .65);
+}
+.card:hover, .proj:hover, .step:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(19, 39, 58, .12), inset 0 1px 0 rgba(255, 255, 255, .65);
+}
+.section.alt {
+  background: rgba(255, 255, 255, .38);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-block: 1px solid rgba(255, 255, 255, .6);
+}
+.kicker, .chips span, .theme-toggle {
+  background: rgba(255, 255, 255, .55);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(255, 255, 255, .7);
+}
+.btn { border-radius: 999px; }
+.btn-solid { box-shadow: 0 8px 22px rgba(36, 97, 242, .32), inset 0 1px 0 rgba(255, 255, 255, .35); }
+.btn-ghost {
+  background: rgba(255, 255, 255, .45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(19, 39, 58, .4);
+}
+.terminal { border-radius: 18px; border: 1px solid rgba(255, 255, 255, .1); }
+.contact-box {
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 24px 60px rgba(19, 39, 58, .25), inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+
+/* logo: el SVG lleva el color, sin caja sólida detrás */
+.brand-mark { background: transparent; filter: drop-shadow(0 5px 12px rgba(36, 97, 242, .35)); }
+
+/* vidrio en modo oscuro */
+html[data-theme="dark"] .nav { background: rgba(11, 18, 32, .55); border-bottom: 1px solid rgba(255, 255, 255, .08); }
+html[data-theme="dark"] .card, html[data-theme="dark"] .proj, html[data-theme="dark"] .step {
+  background: rgba(17, 28, 48, .5);
+  border: 1px solid rgba(255, 255, 255, .09);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+html[data-theme="dark"] .card:hover, html[data-theme="dark"] .proj:hover, html[data-theme="dark"] .step:hover {
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+html[data-theme="dark"] .section.alt { background: rgba(14, 22, 38, .5); border-block: 1px solid rgba(255, 255, 255, .07); }
+html[data-theme="dark"] .kicker, html[data-theme="dark"] .chips span, html[data-theme="dark"] .theme-toggle {
+  background: rgba(17, 28, 48, .5);
+  border: 1px solid rgba(255, 255, 255, .1);
+}
+html[data-theme="dark"] .btn-ghost { background: rgba(255, 255, 255, .06); border-color: rgba(232, 238, 247, .5); }
+html[data-theme="dark"] .contact-box { background: rgba(22, 35, 58, .78); }
+html[data-theme="dark"] .links { background: rgba(17, 28, 48, .92); }
+html[data-theme="dark"] footer { background: rgba(17, 28, 48, .6); }
+html[data-theme="dark"] .brand-mark { background: transparent; filter: drop-shadow(0 5px 14px rgba(110, 168, 255, .4)); }
