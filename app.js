@@ -25,7 +25,7 @@ const observer = new IntersectionObserver(
   { threshold: 0.12 }
 );
 
-document.querySelectorAll(".card, .proj, .stack-col, .contact-box").forEach((el) => {
+document.querySelectorAll(".card, .proj, .stack-col, .contact-box, .step").forEach((el) => {
   el.classList.add("reveal");
   observer.observe(el);
 });
@@ -34,12 +34,17 @@ document.querySelectorAll(".card, .proj, .stack-col, .contact-box").forEach((el)
 document.getElementById("year").textContent = new Date().getFullYear();
 // tema claro/oscuro: respeta la preferencia del sistema y guarda la elección
 const root = document.documentElement;
-const guardado = localStorage.getItem("tema");
-const inicial = guardado || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+const leerTema = () => {
+  try { return localStorage.getItem("tema"); } catch (e) { return null; }
+};
+const guardarTema = (v) => {
+  try { localStorage.setItem("tema", v); } catch (e) {}
+};
+const inicial = leerTema() || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 root.setAttribute("data-theme", inicial);
 
 document.getElementById("themeToggle").addEventListener("click", () => {
   const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
   root.setAttribute("data-theme", next);
-  localStorage.setItem("tema", next);
+  guardarTema(next);
 });
